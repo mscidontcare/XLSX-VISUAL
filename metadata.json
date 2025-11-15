@@ -1,0 +1,5 @@
+{
+  "name": "Vizualizátor časové osy z XLSX",
+  "description": "Nahrajte soubor XLSX s údaji o jízdách a vizualizujte je jako časovou osu. Aplikace automaticky přiřadí řidiče k souběžným jízdám a vygeneruje automatický souhrn. Očekávané sloupce: 'startDate', 'endDate', 'km', 'startPoi.address.city', 'endPoi.address.city', 'driverGroupName'.",
+  "requestFramePermissions": []
+}
